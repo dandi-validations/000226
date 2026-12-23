@@ -1,0 +1,154 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-23T14:10:08+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-23T14:10:08+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000226 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000226 --output ./derivatives bash './code/run.sh' '.' '000226' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000226/draft/dandiset.yaml?versionId=WtP3X0zAyNoLFQfhwffd8mYsw24IRDJx'"...
+2026-12-23T14:10:08+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000226 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSm31/sub-KSm31_ses-20160824T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSm30/sub-KSm30_ses-20160831T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt126/sub-KSt126_ses-20160831T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSm6/sub-KSm6_ses-20160602T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSm8/sub-KSm8_ses-20160604T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSm9/sub-KSm9_ses-20160610T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSm11/sub-KSm11_ses-20160616T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt106/sub-KSt106_ses-20150514T120000_obj-1pi120h_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt107/sub-KSt107_ses-20150515T120000_obj-1lzhy6l_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt107/sub-KSt107_ses-20150515T120000_obj-1yadv1x_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt106/sub-KSt106_ses-20150514T120000_obj-g7vu6s_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt112/sub-KSt112_ses-20150606T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt101/sub-KSt101_ses-20150511T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt107/sub-KSt107_ses-20150514T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt111/sub-KSt111_ses-20150529T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt109/sub-KSt109_ses-20150521T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt112/sub-KSt112_ses-20150610T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt119/sub-KSt119_ses-20150702T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt115/sub-KSt115_ses-20150622T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt119/sub-KSt119_ses-20150703T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt119/sub-KSt119_ses-20150706T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt123/sub-KSt123_ses-20150729T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt128/sub-KSt128_ses-20160913T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt117/sub-KSt117_ses-20150629T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt130/sub-KSt130_ses-20160923T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt135/sub-KSt135_ses-20161024T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt131/sub-KSt131_ses-20160923T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt124/sub-KSt124_ses-20150721T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt122/sub-KSt122_ses-20150719T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt127/sub-KSt127_ses-20160909T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt137/sub-KSt137_ses-20161017T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt137/sub-KSt137_ses-20161018T120000_obj-1cimbwp_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt135/sub-KSt135_ses-20161027T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt137/sub-KSt137_ses-20161015T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt137/sub-KSt137_ses-20161018T120000_obj-1jbvpxr_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt140/sub-KSt140_ses-20161205T120000_obj-13pr4ey_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt138/sub-KSt138_ses-20161120T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt140/sub-KSt140_ses-20161201T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt140/sub-KSt140_ses-20161205T120000_obj-ofsdfk_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt69/sub-KSt69_ses-20140725T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt76/sub-KSt76_ses-20140927T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt66/sub-KSt66_ses-20140711T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt77/sub-KSt77_ses-20141110T120000_obj-k3liaq_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt77/sub-KSt77_ses-20141110T120000_obj-maz7dk_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt80/sub-KSt80_ses-20141025T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt88/sub-KSt88_ses-20150320T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt89/sub-KSt89_ses-20150331T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt89/sub-KSt89_ses-20150401T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt91/sub-KSt91_ses-20150413T120000_obj-2btolv_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt82/sub-KSt82_ses-20141208T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt66/sub-KSt66_ses-20140718T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt93/sub-KSt93_ses-20150416T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt94/sub-KSt94_ses-20150424T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt91/sub-KSt91_ses-20150413T120000_obj-u72o7l_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt97/sub-KSt97_ses-20150427T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt92/sub-KSt92_ses-20150405T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt99/sub-KSt99_ses-20150506T120000_obj-r9qsp2_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt95/sub-KSt95_ses-20150429T120000_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt99/sub-KSt99_ses-20150506T120000_obj-1wybaw_behavior.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/000226/sub-KSt96/sub-KSt96_ses-20150420T120000_behavior.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 60)
+Registered 60 of 60 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000226 (--missing-file-content=stream, -J 8) ===
+2026-12-23 14:10:16,213 [    INFO] Validating 60 files
+2026-12-23 14:11:10,125 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:11:10,539 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:11:16,388 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:12:01,763 [    INFO] [1/60] sub-KSt94/sub-KSt94_ses-20150424T120000_behavior.nwb: 1 issue
+2026-12-23 14:12:05,080 [    INFO] [2/60] sub-KSm11/sub-KSm11_ses-20160616T120000_behavior.nwb: 1 issue
+2026-12-23 14:12:14,593 [    INFO] [3/60] sub-KSt76/sub-KSt76_ses-20140927T120000_behavior.nwb: 1 issue
+2026-12-23 14:12:42,034 [    INFO] [4/60] sub-KSt97/sub-KSt97_ses-20150427T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [5/60] sub-KSt80/sub-KSt80_ses-20141025T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [6/60] sub-KSt101/sub-KSt101_ses-20150511T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [7/60] sub-KSt66/sub-KSt66_ses-20140711T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [8/60] sub-KSt66/sub-KSt66_ses-20140718T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [9/60] sub-KSt117/sub-KSt117_ses-20150629T120000_behavior.nwb: failed
+2026-12-23 14:12:42,302 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.10.14Z-3844.log
+Error: A process in the process pool was terminated abruptly while the future was running or pending.
+dandi validate exited with 1
+dandi validate did not complete; no results are recorded.
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(error): /home/runner/work/000226/000226/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+action summary:
+  get (notneeded: 5)
+  run (error: 1)
+2026-12-23T14:12:51+0000 [INFO    ] con-duct: Summary:
+Exit Code: 1
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 000226 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000226 --output ./derivatives bash './code/run.sh' '.' '000226' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000226/draft/dandiset.yaml?versionId=WtP3X0zAyNoLFQfhwffd8mYsw24IRDJx'
+Log files location: ./logs/duct_
+Wall Clock Time: 162.352 sec
+Memory Peak Usage (RSS): 14.9 GB
+Memory Average Usage (RSS): 8.2 GB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 42.9 GB
+Memory Peak Percentage: 88.30%
+Memory Average Percentage: 48.27%
+CPU Peak Usage: 482.20%
+Average CPU Usage: 277.62%
+
+The run needed more than the 13.6 GiB of memory it may hold, so the kernel stopped 1 of its processes.

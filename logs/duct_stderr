@@ -1,0 +1,24 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-23 14:10:16,213 [    INFO] Validating 60 files
+2026-12-23 14:11:10,125 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:11:10,539 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:11:16,388 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-23 14:12:01,763 [    INFO] [1/60] sub-KSt94/sub-KSt94_ses-20150424T120000_behavior.nwb: 1 issue
+2026-12-23 14:12:05,080 [    INFO] [2/60] sub-KSm11/sub-KSm11_ses-20160616T120000_behavior.nwb: 1 issue
+2026-12-23 14:12:14,593 [    INFO] [3/60] sub-KSt76/sub-KSt76_ses-20140927T120000_behavior.nwb: 1 issue
+2026-12-23 14:12:42,034 [    INFO] [4/60] sub-KSt97/sub-KSt97_ses-20150427T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [5/60] sub-KSt80/sub-KSt80_ses-20141025T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [6/60] sub-KSt101/sub-KSt101_ses-20150511T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [7/60] sub-KSt66/sub-KSt66_ses-20140711T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [8/60] sub-KSt66/sub-KSt66_ses-20140718T120000_behavior.nwb: failed
+2026-12-23 14:12:42,034 [    INFO] [9/60] sub-KSt117/sub-KSt117_ses-20150629T120000_behavior.nwb: failed
+2026-12-23 14:12:42,302 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.23-14.10.14Z-3844.log
+Error: A process in the process pool was terminated abruptly while the future was running or pending.
+dandi validate did not complete; no results are recorded.
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
